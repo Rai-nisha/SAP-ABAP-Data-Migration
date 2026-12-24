@@ -163,11 +163,14 @@ sap-abap-data-migration/
 ├── 📄 README.md
 │
 ├── 📁 01-BDC/
+|   ├── BDC_main.pdf
 │   ├── README.md
 │   ├── 01-Call-Transaction/
 │   └── 02-Session-Method/
 │
 ├── 📁 02-LSMW/
+|    ├── LSMW.pdf
+|    └── README.md
 │
 ├── 📁 03-Using BAPI/
 │
