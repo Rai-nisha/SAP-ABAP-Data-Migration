@@ -9,7 +9,6 @@ A learning repository focused on understanding and practicing
 
 ![SAP](https://img.shields.io/badge/SAP-ABAP-0FA6D4?style=for-the-badge)
 ![Data Migration](https://img.shields.io/badge/Data-Migration-2563EB?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)
 
 </div>
 
