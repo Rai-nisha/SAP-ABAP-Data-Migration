@@ -172,10 +172,8 @@ sap-abap-data-migration/
 |    ├── LSMW.pdf
 |    └── README.md
 │
-├── 📁 03-Using BAPI/
-│
-└── 📁 docs/
-    └── data-migration-process.md
+└── 📁 03-Using BAPI/
+    └── Readme.md
 ```
 
 ---
